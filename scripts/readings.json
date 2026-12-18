@@ -1,0 +1,1013 @@
+{
+  "chapters/b01-clinical-decision.html": {
+    "subdivide": [
+      "sec-b01-core"
+    ],
+    "readings": [
+      {
+        "file": "read-b01-clinical-decision-sec-b01-case.html",
+        "sections": [
+          "sec-b01-case",
+          "sec-b01-core",
+          "an-output-is-worth-the-action-it-changes",
+          "the-decision-map"
+        ],
+        "title": "Clinical decisions and the translational chain — Case and decision"
+      },
+      {
+        "file": "read-b01-clinical-decision-from-rat-to-patient-the-translational-chain.html",
+        "sections": [
+          "from-rat-to-patient-the-translational-chain",
+          "two-teaching-datasets-that-must-stay-apart"
+        ],
+        "title": "Clinical decisions and the translational chain — From rat to patient: the translational chain"
+      },
+      {
+        "file": "read-b01-clinical-decision-sec-b01-lab.html",
+        "sections": [
+          "sec-b01-lab",
+          "sec-b01-countercheck"
+        ],
+        "title": "Clinical decisions and the translational chain — Lab"
+      },
+      {
+        "file": "read-b01-clinical-decision-sec-b01-consequences.html",
+        "sections": [
+          "sec-b01-consequences",
+          "sec-b01-lookup",
+          "sec-b01-further"
+        ],
+        "title": "Clinical decisions and the translational chain — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b02-describe-predict-explain.html": {
+    "subdivide": [
+      "sec-b02-core"
+    ],
+    "readings": [
+      {
+        "file": "read-b02-describe-predict-explain-sec-b02-case.html",
+        "sections": [
+          "sec-b02-case",
+          "sec-b02-core",
+          "three-questions-about-the-same-variables",
+          "the-target-quantity-has-to-be-written-down"
+        ],
+        "title": "Describe, predict, explain — Case and decision"
+      },
+      {
+        "file": "read-b02-describe-predict-explain-a-small-causal-diagram.html",
+        "sections": [
+          "a-small-causal-diagram",
+          "why-the-sign-flips",
+          "what-would-answer-the-head-of-department"
+        ],
+        "title": "Describe, predict, explain — A small causal diagram"
+      },
+      {
+        "file": "read-b02-describe-predict-explain-sec-b02-lab.html",
+        "sections": [
+          "sec-b02-lab"
+        ],
+        "title": "Describe, predict, explain — Lab"
+      },
+      {
+        "file": "read-b02-describe-predict-explain-sec-b02-countercheck.html",
+        "sections": [
+          "sec-b02-countercheck",
+          "sec-b02-consequences",
+          "sec-b02-lookup",
+          "sec-b02-further"
+        ],
+        "title": "Describe, predict, explain — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b03-how-data-arise.html": {
+    "subdivide": [
+      "sec-b03-core",
+      "sec-b03-lab"
+    ],
+    "readings": [
+      {
+        "file": "read-b03-how-data-arise-sec-b03-case.html",
+        "sections": [
+          "sec-b03-case",
+          "sec-b03-core",
+          "every-row-has-a-history",
+          "different-reasons-different-consequences"
+        ],
+        "title": "How data arise: missingness and denominators — Case and decision"
+      },
+      {
+        "file": "read-b03-how-data-arise-many-rows-few-units.html",
+        "sections": [
+          "many-rows-few-units",
+          "rare-combinations-identify-people",
+          "sec-b03-lab",
+          "step-1-the-patient-table-and-the-planned-visit-table",
+          "step-2-the-data-dictionary",
+          "step-3-counts-and-denominators"
+        ],
+        "title": "How data arise: missingness and denominators — Many rows, few units"
+      },
+      {
+        "file": "read-b03-how-data-arise-step-4-patients-measurements-and-linked-records-counted-twice.html",
+        "sections": [
+          "step-4-patients-measurements-and-linked-records-counted-twice",
+          "step-5-first-trajectory-figure-individual-courses",
+          "step-6-second-trajectory-figure-means-with-their-denominators",
+          "step-7-saving-the-tables-for-the-next-chapter",
+          "step-8-pseudoreplication-in-the-hsi-rat-study",
+          "step-9-rare-combinations-in-a-registry-extract"
+        ],
+        "title": "How data arise: missingness and denominators — Step 4: patients, measurements and linked records, counted twice"
+      },
+      {
+        "file": "read-b03-how-data-arise-sec-b03-countercheck.html",
+        "sections": [
+          "sec-b03-countercheck",
+          "sec-b03-consequences",
+          "sec-b03-lookup",
+          "sec-b03-further"
+        ],
+        "title": "How data arise: missingness and denominators — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b04-reconstructing-a-project-in-r.html": {
+    "subdivide": [
+      "sec-b04-core",
+      "sec-b04-lab"
+    ],
+    "readings": [
+      {
+        "file": "read-b04-reconstructing-a-project-in-r-sec-b04-case.html",
+        "sections": [
+          "sec-b04-case",
+          "sec-b04-core",
+          "reproducible-is-a-modest-checkable-promise",
+          "a-project-that-runs-with-one-command"
+        ],
+        "title": "Reconstructing a research project in R — Case and decision"
+      },
+      {
+        "file": "read-b04-reconstructing-a-project-in-r-what-a-colleague-needs-to-rerun-it.html",
+        "sections": [
+          "what-a-colleague-needs-to-rerun-it",
+          "versions-of-code-data-and-software",
+          "every-exported-file-carries-its-passport",
+          "sec-b04-lab",
+          "step-1-r-objects-in-five-minutes",
+          "step-2-reading-a-file-with-a-relative-path"
+        ],
+        "title": "Reconstructing a research project in R — What a colleague needs to rerun it"
+      },
+      {
+        "file": "read-b04-reconstructing-a-project-in-r-step-3-a-base-graphic.html",
+        "sections": [
+          "step-3-a-base-graphic",
+          "step-4-long-and-wide",
+          "step-5-start-instructions-and-data-schema",
+          "step-6-the-scripts",
+          "step-7-the-one-command-run-inside-this-chapter"
+        ],
+        "title": "Reconstructing a research project in R — Step 3: a base graphic"
+      },
+      {
+        "file": "read-b04-reconstructing-a-project-in-r-step-8-software-version-and-report.html",
+        "sections": [
+          "step-8-software-version-and-report",
+          "step-9-version-control-with-git",
+          "step-10-the-artefact-register",
+          "sec-b04-countercheck",
+          "sec-b04-consequences",
+          "sec-b04-lookup",
+          "sec-b04-further"
+        ],
+        "title": "Reconstructing a research project in R — Step 8: software version and report"
+      }
+    ]
+  },
+  "chapters/b05-from-baseline-to-learning-model.html": {
+    "subdivide": [
+      "sec-b05-lab"
+    ],
+    "readings": [
+      {
+        "file": "read-b05-from-baseline-to-learning-model-sec-b05-case.html",
+        "sections": [
+          "sec-b05-case",
+          "sec-b05-core"
+        ],
+        "title": "From baseline to learning model — Case and decision"
+      },
+      {
+        "file": "read-b05-from-baseline-to-learning-model-sec-b05-lab.html",
+        "sections": [
+          "sec-b05-lab",
+          "step-1-generate-the-synthetic-cohort",
+          "step-2-split-once-by-patient-and-assign-the-inner-folds",
+          "step-3-learn-the-preprocessing-from-development-data-only",
+          "step-4-null-model-points-rule-and-logistic-regression",
+          "step-5-elastic-net-tuned-in-the-inner-folds",
+          "step-6-gradient-boosting-tuned-in-the-inner-folds",
+          "step-7-compare-all-candidates-on-the-inner-folds",
+          "step-8-final-fits-and-one-look-at-the-test-set"
+        ],
+        "title": "From baseline to learning model — Step 1 · Generate the synthetic cohort"
+      },
+      {
+        "file": "read-b05-from-baseline-to-learning-model-step-9-export-the-teaching-file.html",
+        "sections": [
+          "step-9-export-the-teaching-file",
+          "sec-b05-countercheck"
+        ],
+        "title": "From baseline to learning model — Step 9 · Export the teaching file"
+      },
+      {
+        "file": "read-b05-from-baseline-to-learning-model-sec-b05-consequences.html",
+        "sections": [
+          "sec-b05-consequences",
+          "sec-b05-lookup",
+          "sec-b05-further"
+        ],
+        "title": "From baseline to learning model — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b06-accuracy-calibration-utility.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b06-accuracy-calibration-utility-sec-b06-case.html",
+        "sections": [
+          "sec-b06-case",
+          "sec-b06-core"
+        ],
+        "title": "Accuracy, calibration and clinical utility — Case and decision"
+      },
+      {
+        "file": "read-b06-accuracy-calibration-utility-sec-b06-lab.html",
+        "sections": [
+          "sec-b06-lab",
+          "sec-b06-countercheck"
+        ],
+        "title": "Accuracy, calibration and clinical utility — Lab"
+      },
+      {
+        "file": "read-b06-accuracy-calibration-utility-sec-b06-consequences.html",
+        "sections": [
+          "sec-b06-consequences",
+          "sec-b06-lookup",
+          "sec-b06-further"
+        ],
+        "title": "Accuracy, calibration and clinical utility — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b07-reading-an-ai-study.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b07-reading-an-ai-study-sec-b07-case.html",
+        "sections": [
+          "sec-b07-case",
+          "sec-b07-core"
+        ],
+        "title": "Reading an AI study critically — Case and decision"
+      },
+      {
+        "file": "read-b07-reading-an-ai-study-sec-b07-lab.html",
+        "sections": [
+          "sec-b07-lab",
+          "sec-b07-countercheck"
+        ],
+        "title": "Reading an AI study critically — Lab"
+      },
+      {
+        "file": "read-b07-reading-an-ai-study-sec-b07-consequences.html",
+        "sections": [
+          "sec-b07-consequences",
+          "sec-b07-lookup",
+          "sec-b07-further"
+        ],
+        "title": "Reading an AI study critically — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b08-language-models.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b08-language-models-sec-b08-case.html",
+        "sections": [
+          "sec-b08-case",
+          "sec-b08-core"
+        ],
+        "title": "Language models in clinic and science — Case and decision"
+      },
+      {
+        "file": "read-b08-language-models-sec-b08-lab.html",
+        "sections": [
+          "sec-b08-lab",
+          "sec-b08-countercheck"
+        ],
+        "title": "Language models in clinic and science — Lab"
+      },
+      {
+        "file": "read-b08-language-models-sec-b08-consequences.html",
+        "sections": [
+          "sec-b08-consequences",
+          "sec-b08-lookup",
+          "sec-b08-further"
+        ],
+        "title": "Language models in clinic and science — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b09-fracture-alert-emergency-department.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b09-fracture-alert-emergency-department-sec-b09-case.html",
+        "sections": [
+          "sec-b09-case",
+          "sec-b09-core"
+        ],
+        "title": "A fracture alert in the emergency department — Case and decision"
+      },
+      {
+        "file": "read-b09-fracture-alert-emergency-department-sec-b09-lab.html",
+        "sections": [
+          "sec-b09-lab",
+          "sec-b09-countercheck"
+        ],
+        "title": "A fracture alert in the emergency department — Lab"
+      },
+      {
+        "file": "read-b09-fracture-alert-emergency-department-sec-b09-consequences.html",
+        "sections": [
+          "sec-b09-consequences",
+          "sec-b09-lookup",
+          "sec-b09-further"
+        ],
+        "title": "A fracture alert in the emergency department — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b10-hyperspectral-imaging.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b10-hyperspectral-imaging-sec-b10-case.html",
+        "sections": [
+          "sec-b10-case",
+          "sec-b10-core"
+        ],
+        "title": "Hyperspectral imaging — Case and decision"
+      },
+      {
+        "file": "read-b10-hyperspectral-imaging-sec-b10-lab.html",
+        "sections": [
+          "sec-b10-lab"
+        ],
+        "title": "Hyperspectral imaging — Lab"
+      },
+      {
+        "file": "read-b10-hyperspectral-imaging-sec-b10-countercheck.html",
+        "sections": [
+          "sec-b10-countercheck",
+          "sec-b10-consequences",
+          "sec-b10-lookup",
+          "sec-b10-further"
+        ],
+        "title": "Hyperspectral imaging — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b11-gait-from-video.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b11-gait-from-video-sec-b11-case.html",
+        "sections": [
+          "sec-b11-case",
+          "sec-b11-core"
+        ],
+        "title": "Measuring gait from video — Case and decision"
+      },
+      {
+        "file": "read-b11-gait-from-video-sec-b11-lab.html",
+        "sections": [
+          "sec-b11-lab"
+        ],
+        "title": "Measuring gait from video — Lab"
+      },
+      {
+        "file": "read-b11-gait-from-video-sec-b11-countercheck.html",
+        "sections": [
+          "sec-b11-countercheck",
+          "sec-b11-consequences",
+          "sec-b11-lookup",
+          "sec-b11-further"
+        ],
+        "title": "Measuring gait from video — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b12-spatial-biology.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b12-spatial-biology-sec-b12-case.html",
+        "sections": [
+          "sec-b12-case",
+          "sec-b12-core"
+        ],
+        "title": "Spatial biology and image analysis — Case and decision"
+      },
+      {
+        "file": "read-b12-spatial-biology-sec-b12-lab.html",
+        "sections": [
+          "sec-b12-lab"
+        ],
+        "title": "Spatial biology and image analysis — Lab"
+      },
+      {
+        "file": "read-b12-spatial-biology-sec-b12-countercheck.html",
+        "sections": [
+          "sec-b12-countercheck",
+          "sec-b12-consequences",
+          "sec-b12-lookup",
+          "sec-b12-further"
+        ],
+        "title": "Spatial biology and image analysis — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b13-longitudinal-biomarkers.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b13-longitudinal-biomarkers-sec-b13-case.html",
+        "sections": [
+          "sec-b13-case",
+          "sec-b13-core"
+        ],
+        "title": "Longitudinal biomarkers — Case and decision"
+      },
+      {
+        "file": "read-b13-longitudinal-biomarkers-sec-b13-lab.html",
+        "sections": [
+          "sec-b13-lab"
+        ],
+        "title": "Longitudinal biomarkers — Lab"
+      },
+      {
+        "file": "read-b13-longitudinal-biomarkers-sec-b13-countercheck.html",
+        "sections": [
+          "sec-b13-countercheck",
+          "sec-b13-consequences",
+          "sec-b13-lookup",
+          "sec-b13-further"
+        ],
+        "title": "Longitudinal biomarkers — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b14-cluster-gradient-artefact.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b14-cluster-gradient-artefact-sec-b14-case.html",
+        "sections": [
+          "sec-b14-case",
+          "sec-b14-core"
+        ],
+        "title": "Cluster, gradient or artefact — Case and decision"
+      },
+      {
+        "file": "read-b14-cluster-gradient-artefact-sec-b14-lab.html",
+        "sections": [
+          "sec-b14-lab"
+        ],
+        "title": "Cluster, gradient or artefact — Lab"
+      },
+      {
+        "file": "read-b14-cluster-gradient-artefact-sec-b14-countercheck.html",
+        "sections": [
+          "sec-b14-countercheck",
+          "sec-b14-consequences",
+          "sec-b14-lookup",
+          "sec-b14-further"
+        ],
+        "title": "Cluster, gradient or artefact — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b15-mechanistic-models-pharmacometrics.html": {
+    "subdivide": [
+      "sec-b15-lab"
+    ],
+    "readings": [
+      {
+        "file": "read-b15-mechanistic-models-pharmacometrics-sec-b15-case.html",
+        "sections": [
+          "sec-b15-case",
+          "sec-b15-core"
+        ],
+        "title": "Mechanistic models and pharmacometrics — Case and decision"
+      },
+      {
+        "file": "read-b15-mechanistic-models-pharmacometrics-sec-b15-lab.html",
+        "sections": [
+          "sec-b15-lab",
+          "step-1-parameters-with-units",
+          "step-2-the-numerical-solver-against-the-analytical-solution",
+          "step-3-structural-identifiability-at-a-single-time",
+          "step-4-expected-precision-of-each-design",
+          "step-5-the-model-free-baseline",
+          "step-6-interindividual-variability-and-the-two-stage-shortcut"
+        ],
+        "title": "Mechanistic models and pharmacometrics — Step 1: parameters with units"
+      },
+      {
+        "file": "read-b15-mechanistic-models-pharmacometrics-sec-b15-countercheck.html",
+        "sections": [
+          "sec-b15-countercheck",
+          "sec-b15-consequences",
+          "sec-b15-lookup",
+          "sec-b15-further"
+        ],
+        "title": "Mechanistic models and pharmacometrics — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b16-bayes-small-samples-3rs.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b16-bayes-small-samples-3rs-sec-b16-case.html",
+        "sections": [
+          "sec-b16-case",
+          "sec-b16-core"
+        ],
+        "title": "Bayes, small samples and the 3Rs — Case and decision"
+      },
+      {
+        "file": "read-b16-bayes-small-samples-3rs-sec-b16-lab.html",
+        "sections": [
+          "sec-b16-lab"
+        ],
+        "title": "Bayes, small samples and the 3Rs — Lab"
+      },
+      {
+        "file": "read-b16-bayes-small-samples-3rs-sec-b16-countercheck.html",
+        "sections": [
+          "sec-b16-countercheck",
+          "sec-b16-consequences",
+          "sec-b16-lookup",
+          "sec-b16-further"
+        ],
+        "title": "Bayes, small samples and the 3Rs — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b17-forecasting-patient-flow.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b17-forecasting-patient-flow-sec-b17-case.html",
+        "sections": [
+          "sec-b17-case",
+          "sec-b17-core"
+        ],
+        "title": "Forecasting patient flow — Case and decision"
+      },
+      {
+        "file": "read-b17-forecasting-patient-flow-sec-b17-lab.html",
+        "sections": [
+          "sec-b17-lab"
+        ],
+        "title": "Forecasting patient flow — Lab"
+      },
+      {
+        "file": "read-b17-forecasting-patient-flow-sec-b17-countercheck.html",
+        "sections": [
+          "sec-b17-countercheck",
+          "sec-b17-consequences",
+          "sec-b17-lookup",
+          "sec-b17-further"
+        ],
+        "title": "Forecasting patient flow — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b18-mass-casualty-capacity-simulation.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b18-mass-casualty-capacity-simulation-sec-b18-case.html",
+        "sections": [
+          "sec-b18-case",
+          "sec-b18-core"
+        ],
+        "title": "Mass casualty incidents, operating capacity and simulation — Case and decision"
+      },
+      {
+        "file": "read-b18-mass-casualty-capacity-simulation-sec-b18-lab.html",
+        "sections": [
+          "sec-b18-lab"
+        ],
+        "title": "Mass casualty incidents, operating capacity and simulation — Lab"
+      },
+      {
+        "file": "read-b18-mass-casualty-capacity-simulation-sec-b18-countercheck.html",
+        "sections": [
+          "sec-b18-countercheck",
+          "sec-b18-consequences",
+          "sec-b18-lookup",
+          "sec-b18-further"
+        ],
+        "title": "Mass casualty incidents, operating capacity and simulation — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b19-transfer-across-centres-and-species.html": {
+    "subdivide": [
+      "sec-b19-lab"
+    ],
+    "readings": [
+      {
+        "file": "read-b19-transfer-across-centres-and-species-sec-b19-case.html",
+        "sections": [
+          "sec-b19-case",
+          "sec-b19-core"
+        ],
+        "title": "From one centre or species to the next — Case and decision"
+      },
+      {
+        "file": "read-b19-transfer-across-centres-and-species-sec-b19-lab.html",
+        "sections": [
+          "sec-b19-lab",
+          "raw-values-and-the-recall-model",
+          "image-wise-split-recognition",
+          "animal-wise-split-new-animals",
+          "a-split-plan-with-zero-id-overlap",
+          "self-contained-variant-a-nearest-neighbour-model"
+        ],
+        "title": "From one centre or species to the next — Raw values and the recall model"
+      },
+      {
+        "file": "read-b19-transfer-across-centres-and-species-variation-between-independent-animals.html",
+        "sections": [
+          "variation-between-independent-animals",
+          "deepening-a-missing-modality-as-a-stress-test"
+        ],
+        "title": "From one centre or species to the next — Variation between independent animals"
+      },
+      {
+        "file": "read-b19-transfer-across-centres-and-species-sec-b19-countercheck.html",
+        "sections": [
+          "sec-b19-countercheck",
+          "sec-b19-consequences",
+          "sec-b19-lookup",
+          "sec-b19-further"
+        ],
+        "title": "From one centre or species to the next — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b20-pilot-operation-monitoring.html": {
+    "subdivide": [
+      "sec-b20-lab"
+    ],
+    "readings": [
+      {
+        "file": "read-b20-pilot-operation-monitoring-sec-b20-case.html",
+        "sections": [
+          "sec-b20-case",
+          "sec-b20-core"
+        ],
+        "title": "Pilot operation, impact and monitoring — Case and decision"
+      },
+      {
+        "file": "read-b20-pilot-operation-monitoring-sec-b20-lab.html",
+        "sections": [
+          "sec-b20-lab",
+          "step-1-simulate-the-pilot",
+          "step-2-a-weekly-control-chart-per-shift-type",
+          "step-3-the-per-shift-stop-rule",
+          "step-4-performance-with-honest-denominators",
+          "step-5-small-aggregates-and-disclosure"
+        ],
+        "title": "Pilot operation, impact and monitoring — Step 1: simulate the pilot"
+      },
+      {
+        "file": "read-b20-pilot-operation-monitoring-the-monitoring-sheet.html",
+        "sections": [
+          "the-monitoring-sheet",
+          "sec-b20-exercise",
+          "sec-b20-countercheck"
+        ],
+        "title": "Pilot operation, impact and monitoring — The monitoring sheet"
+      },
+      {
+        "file": "read-b20-pilot-operation-monitoring-sec-b20-consequences.html",
+        "sections": [
+          "sec-b20-consequences",
+          "sec-b20-lookup",
+          "sec-b20-further"
+        ],
+        "title": "Pilot operation, impact and monitoring — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b21-ethics.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b21-ethics-sec-b21-case.html",
+        "sections": [
+          "sec-b21-case",
+          "sec-b21-core"
+        ],
+        "title": "Ethics at the bedside and in study design — Case and decision"
+      },
+      {
+        "file": "read-b21-ethics-sec-b21-exercise.html",
+        "sections": [
+          "sec-b21-exercise",
+          "sec-b21-countercheck"
+        ],
+        "title": "Ethics at the bedside and in study design — Decision exercise"
+      },
+      {
+        "file": "read-b21-ethics-sec-b21-consequences.html",
+        "sections": [
+          "sec-b21-consequences",
+          "sec-b21-lookup",
+          "sec-b21-further"
+        ],
+        "title": "Ethics at the bedside and in study design — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b22-regulation.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b22-regulation-sec-b22-case.html",
+        "sections": [
+          "sec-b22-case",
+          "sec-b22-core"
+        ],
+        "title": "Regulating research software and clinical AI — Case and decision"
+      },
+      {
+        "file": "read-b22-regulation-sec-b22-exercise.html",
+        "sections": [
+          "sec-b22-exercise",
+          "sec-b22-countercheck"
+        ],
+        "title": "Regulating research software and clinical AI — Decision exercise"
+      },
+      {
+        "file": "read-b22-regulation-sec-b22-consequences.html",
+        "sections": [
+          "sec-b22-consequences",
+          "sec-b22-lookup",
+          "sec-b22-further"
+        ],
+        "title": "Regulating research software and clinical AI — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b23-data-protection.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b23-data-protection-sec-b23-case.html",
+        "sections": [
+          "sec-b23-case",
+          "sec-b23-core"
+        ],
+        "title": "Data protection along the entire data flow — Case and decision"
+      },
+      {
+        "file": "read-b23-data-protection-sec-b23-exercise.html",
+        "sections": [
+          "sec-b23-exercise",
+          "sec-b23-countercheck"
+        ],
+        "title": "Data protection along the entire data flow — Decision exercise"
+      },
+      {
+        "file": "read-b23-data-protection-sec-b23-consequences.html",
+        "sections": [
+          "sec-b23-consequences",
+          "sec-b23-lookup",
+          "sec-b23-further"
+        ],
+        "title": "Data protection along the entire data flow — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b24-information-security-recovery.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b24-information-security-recovery-sec-b24-case.html",
+        "sections": [
+          "sec-b24-case",
+          "sec-b24-core"
+        ],
+        "title": "Information security and recovery — Case and decision"
+      },
+      {
+        "file": "read-b24-information-security-recovery-sec-b24-lab.html",
+        "sections": [
+          "sec-b24-lab",
+          "sec-b24-countercheck"
+        ],
+        "title": "Information security and recovery — Lab"
+      },
+      {
+        "file": "read-b24-information-security-recovery-sec-b24-consequences.html",
+        "sections": [
+          "sec-b24-consequences",
+          "sec-b24-lookup",
+          "sec-b24-further"
+        ],
+        "title": "Information security and recovery — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b25-security-risks-ai-systems.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-b25-security-risks-ai-systems-sec-b25-case.html",
+        "sections": [
+          "sec-b25-case",
+          "sec-b25-core"
+        ],
+        "title": "Security risks of learning and generative systems — Case and decision"
+      },
+      {
+        "file": "read-b25-security-risks-ai-systems-sec-b25-lab.html",
+        "sections": [
+          "sec-b25-lab",
+          "sec-b25-countercheck"
+        ],
+        "title": "Security risks of learning and generative systems — Lab"
+      },
+      {
+        "file": "read-b25-security-risks-ai-systems-sec-b25-consequences.html",
+        "sections": [
+          "sec-b25-consequences",
+          "sec-b25-lookup",
+          "sec-b25-further"
+        ],
+        "title": "Security risks of learning and generative systems — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b26-secondary-use-open-science.html": {
+    "subdivide": [
+      "sec-b26-core"
+    ],
+    "readings": [
+      {
+        "file": "read-b26-secondary-use-open-science-sec-b26-case.html",
+        "sections": [
+          "sec-b26-case",
+          "sec-b26-core",
+          "secondary-use-is-a-change-of-purpose",
+          "openness-in-tiers"
+        ],
+        "title": "Secondary use and responsible open science — Case and decision"
+      },
+      {
+        "file": "read-b26-secondary-use-open-science-anonymity-depends-on-the-recipient.html",
+        "sections": [
+          "anonymity-depends-on-the-recipient",
+          "reproducibility-without-exporting-raw-data"
+        ],
+        "title": "Secondary use and responsible open science — Anonymity depends on the recipient"
+      },
+      {
+        "file": "read-b26-secondary-use-open-science-sec-b26-lab.html",
+        "sections": [
+          "sec-b26-lab",
+          "sec-b26-countercheck"
+        ],
+        "title": "Secondary use and responsible open science — Lab"
+      },
+      {
+        "file": "read-b26-secondary-use-open-science-sec-b26-consequences.html",
+        "sections": [
+          "sec-b26-consequences",
+          "sec-b26-lookup",
+          "sec-b26-further"
+        ],
+        "title": "Secondary use and responsible open science — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b27-model-passport-study-report.html": {
+    "subdivide": [
+      "sec-b27-core"
+    ],
+    "readings": [
+      {
+        "file": "read-b27-model-passport-study-report-sec-b27-case.html",
+        "sections": [
+          "sec-b27-case",
+          "sec-b27-core",
+          "one-target-statement-one-passport"
+        ],
+        "title": "Model passport, study report and decision — Case and decision"
+      },
+      {
+        "file": "read-b27-model-passport-study-report-three-rules-for-filling-in.html",
+        "sections": [
+          "three-rules-for-filling-in",
+          "a-separate-decision-sheet",
+          "choosing-the-reporting-path",
+          "the-counter-review"
+        ],
+        "title": "Model passport, study report and decision — Three rules for filling in"
+      },
+      {
+        "file": "read-b27-model-passport-study-report-sec-b27-lab.html",
+        "sections": [
+          "sec-b27-lab",
+          "sec-b27-countercheck"
+        ],
+        "title": "Model passport, study report and decision — Lab"
+      },
+      {
+        "file": "read-b27-model-passport-study-report-sec-b27-consequences.html",
+        "sections": [
+          "sec-b27-consequences",
+          "sec-b27-lookup",
+          "sec-b27-further"
+        ],
+        "title": "Model passport, study report and decision — Consequences for patients and operations"
+      }
+    ]
+  },
+  "chapters/b28-case-atlas-glossary.html": {
+    "subdivide": [
+      "sec-b28-core",
+      "sec-b28-lookup"
+    ],
+    "readings": [
+      {
+        "file": "read-b28-case-atlas-glossary-sec-b28-case.html",
+        "sections": [
+          "sec-b28-case",
+          "sec-b28-core",
+          "start-from-the-decision-not-from-the-data",
+          "the-route-by-risk",
+          "two-reading-routes-as-examples"
+        ],
+        "title": "Case atlas, glossary and transfer — Case and decision"
+      },
+      {
+        "file": "read-b28-case-atlas-glossary-combining-routes-the-coordinators-three-requests.html",
+        "sections": [
+          "combining-routes-the-coordinators-three-requests",
+          "working-with-the-atlas",
+          "sec-b28-lab",
+          "sec-b28-countercheck"
+        ],
+        "title": "Case atlas, glossary and transfer — Combining routes: the coordinator’s three requests"
+      },
+      {
+        "file": "read-b28-case-atlas-glossary-sec-b28-consequences.html",
+        "sections": [
+          "sec-b28-consequences",
+          "sec-b28-lookup",
+          "case-atlas"
+        ],
+        "title": "Case atlas, glossary and transfer — Consequences for patients and operations"
+      },
+      {
+        "file": "read-b28-case-atlas-glossary-formative-model-answers.html",
+        "sections": [
+          "formative-model-answers",
+          "navigator-by-goal-and-by-data-type",
+          "glossary-englishgerman",
+          "register-of-common-mistakes",
+          "the-next-experiment-on-one-page",
+          "sec-b28-further"
+        ],
+        "title": "Case atlas, glossary and transfer — Formative model answers"
+      }
+    ]
+  }
+}
