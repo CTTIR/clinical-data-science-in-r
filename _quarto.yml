@@ -121,6 +121,7 @@
           "text": "<script defer data-domain=\"cttir.github.io/clinical-data-science-in-r\" src=\"https://analytics.hellebo.de/js/script.file-downloads.outbound-links.js\"></script>"
         }
       ],
+      "include-after-body": "style/publication-links.html",
       "css": "styles.css"
     },
     "epub": {
@@ -131,7 +132,7 @@
       "pdf-engine": "xelatex",
       "toc": true,
       "keep-tex": true,
-      "include-in-header": "style/provenance.tex"
+      "include-in-header": ["style/provenance.tex", "style/publication.tex"]
     }
   },
   "execute": {

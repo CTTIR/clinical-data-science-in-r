@@ -1,0 +1,157 @@
+{
+  "site": "https://cttir.github.io/clinical-data-science-in-r/",
+  "imprint": "appendices/edition-notes.html",
+  "links": [
+    "https://cttir.github.io/clinical-data-science-in-r/appendices/edition-notes.html#imprint",
+    "https://cttir.github.io/website/impressum/",
+    "https://cttir.github.io/website/datenschutz/",
+    "https://cttir.github.io/clinical-data-science-in-r/appendices/edition-notes.html#vg-wort"
+  ],
+  "articles": {
+    "chapters/b01-clinical-decision.html": {
+      "characters": 11585,
+      "sha256": "c8bcc445a46e8a5a392e9350d3e3b9b1d0abef72b63e51a46174e0afd19cc792",
+      "image_sha256": "e8961f7f039ef6387f3e344271603d3fd539526e40b27d7f777f2cd6bc47f851"
+    },
+    "chapters/b02-describe-predict-explain.html": {
+      "characters": 11262,
+      "sha256": "cf6ebe8295a75dbd5456f4498fb54f6d18562e8527e16071187b0ce1d52f2452",
+      "image_sha256": "5739ca754ab3ff330ce840c52cea56f72e1c57b1a1bca32b86b637ebd5e4a4dd"
+    },
+    "chapters/b03-how-data-arise.html": {
+      "characters": 13270,
+      "sha256": "05a3eb6461909d52edcf05daeab8b6ca2f03d8547a64e76dcb1d512d8a9f8d7f",
+      "image_sha256": "49103801d710bd8f609b38f060a299f5a80d8dc117a62c3f34aa8ca348ec1832"
+    },
+    "chapters/b04-reconstructing-a-project-in-r.html": {
+      "characters": 12996,
+      "sha256": "c5b3475b2d922f4c673430f1faafc7378e5b4fd3265b317fa1c8bac8ac221433",
+      "image_sha256": "a1589e1d7b0aab300196aea0b584dbb9d04bc2fd70c9dc231db156682326e896"
+    },
+    "chapters/b05-from-baseline-to-learning-model.html": {
+      "characters": 16139,
+      "sha256": "f44ad18e1a7efa5279c808187bf15d82e57d118b34eca3e88e0fb97801e4f6e0",
+      "image_sha256": "52e5e6bb31b579d7a3dd4d23eea8b3d51af45f092a3db1d724c1c70c4914cdfd"
+    },
+    "chapters/b06-accuracy-calibration-utility.html": {
+      "characters": 12833,
+      "sha256": "3a9b64f07a1e33381ae8353dddb67d2a4b8f746fa318f67a06894c23b99e8b13",
+      "image_sha256": "19b22ec1a6b46ddaf7267de85b29fbce6aff3ee618f6dca759ccea051ad3649d"
+    },
+    "chapters/b07-reading-an-ai-study.html": {
+      "characters": 12766,
+      "sha256": "c67c5eb29bd528e8e07f5e9f2b2bc2ffae5d39d0d058c2bb9232a6b538ea5993",
+      "image_sha256": "890c6786fc224ec12539a7a68dcfbe36664e4955be64a7ac5db96832c807d6e7"
+    },
+    "chapters/b08-language-models.html": {
+      "characters": 13571,
+      "sha256": "e673988b03c3ad0eae8795ea53c19487b7031c94c02827b44c7f4d8ed14bd3fa",
+      "image_sha256": "795cbdcc1bed2925449c57dab2786c7458bf217b043809faf35474d3b47a1f77"
+    },
+    "chapters/b09-fracture-alert-emergency-department.html": {
+      "characters": 12793,
+      "sha256": "a210883fbf04adbfbc6ad49bcc06b021f78855076e11e306abd9d7ba5384153f",
+      "image_sha256": "648b2951a2ab1af614aedd0f62179bdcbb97a770757d3e1caf637a779752bb48"
+    },
+    "chapters/b10-hyperspectral-imaging.html": {
+      "characters": 13418,
+      "sha256": "d96f9465f65ad51d8695b2b96822d1a452d3c74f09c19331c71bf0b7be635b75",
+      "image_sha256": "43743a02efef3689c13c2abb89164dd9fb50ba506007f1e0214e08c34a68969a"
+    },
+    "chapters/b11-gait-from-video.html": {
+      "characters": 12559,
+      "sha256": "c70a1801d81ed5b9f449955a5a68fe09184586e45891490ad502f1643d66ba76",
+      "image_sha256": "90d0f483ea902ae7d4fea7d8f22f5b5ecfaa48697d041ef0f5fca39136719f8d"
+    },
+    "chapters/b12-spatial-biology.html": {
+      "characters": 14171,
+      "sha256": "5458a2c23085e6fb0311bdb177c9aabf62dd40f43ea51986727ec9f077176c8e",
+      "image_sha256": "7e426a767902d07b6df3447292a936d601df74d8c760cc66818b44a873a7bf68"
+    },
+    "chapters/b13-longitudinal-biomarkers.html": {
+      "characters": 12182,
+      "sha256": "4b142f4ea0d737e141de8248bcf1da8f1004e0a8d9c78103d84bbfca95fd4962",
+      "image_sha256": "9535d04f72e57b5fdebbfc065853a423151a45f59d0c915b768b4193569d9b03"
+    },
+    "chapters/b14-cluster-gradient-artefact.html": {
+      "characters": 12422,
+      "sha256": "143c974031122aa137d266de3648a91a793bf16cb62ab3fe7ccf63d917842d63",
+      "image_sha256": "e3a417d52c6c9750e35f96c68dfa80de2769e87484febaf17c7a653a23fa497a"
+    },
+    "chapters/b15-mechanistic-models-pharmacometrics.html": {
+      "characters": 13778,
+      "sha256": "e6870a2a4c2a4cfdd2a038b8f5c07f1158bac7564c0bc81e282eeef55224b068",
+      "image_sha256": "db358ad4b5fe2089ed32123620a1ed64b376cdabd8f67ecf2b4b3520ad68428d"
+    },
+    "chapters/b16-bayes-small-samples-3rs.html": {
+      "characters": 13702,
+      "sha256": "d352f8950563e9949f215a8bec98177f50cd0bb5a6f414dfc0cc7f731d5c2c68",
+      "image_sha256": "85945ed8cff1000bb7c0d65b2018044c49eb5962a73e52f61bfeb65c43b68119"
+    },
+    "chapters/b17-forecasting-patient-flow.html": {
+      "characters": 11733,
+      "sha256": "288b99b150908ed8e9306e50148f54268f22fd697cca67a00d644f86ee4a68b3",
+      "image_sha256": "ed2b4c48b3ff62a699411d12469180135b0cd46373521e6408bd5615a78477d2"
+    },
+    "chapters/b18-mass-casualty-capacity-simulation.html": {
+      "characters": 13444,
+      "sha256": "70c89ba410c03ded8944a7310af9837e411c6b6e6de6774ceba8c0707d38ea32",
+      "image_sha256": "54f5ef00a91c141e13769e436aedf3dae4dd797e090966786df33aeb57f5d748"
+    },
+    "chapters/b19-transfer-across-centres-and-species.html": {
+      "characters": 14465,
+      "sha256": "a945dca2a8e5c124e9f3ee46906d83a2827a9d0c7021ce6226e71ee082d296e5",
+      "image_sha256": "38e6957f056d1ec54c329a6d9d693c7a9531e96afb1a7ed3fdf1e237a276c9df"
+    },
+    "chapters/b20-pilot-operation-monitoring.html": {
+      "characters": 16090,
+      "sha256": "f1d6b6b0f5476baa2b8fe97ace2d871f24dbae9c66b859754978df980563644f",
+      "image_sha256": "d56cd8c2a735b029d16cf9a270b0d0ce63d273a43e2adeb993bb5084389e4155"
+    },
+    "chapters/b21-ethics.html": {
+      "characters": 12945,
+      "sha256": "8f3d417bae141e207a60f80071d3cc1522083782c9bbaeaab5693bb8d13d66cf",
+      "image_sha256": "876f4df2dd4d959097cf715dca061f2f68e532a029632912b634ec2cd2adffd6"
+    },
+    "chapters/b22-regulation.html": {
+      "characters": 14229,
+      "sha256": "350e16071206fd035eb72c0ec01ed351656ff0d5bf0ce68ebdba79ae9c11bf32",
+      "image_sha256": "1b821dd8ef07dc8a7119b159efd2e9d731394f6af71edbc88c72e83e2e5ec1a7"
+    },
+    "chapters/b23-data-protection.html": {
+      "characters": 13774,
+      "sha256": "247b880ff2ed987be992f95e6aed59b1f425a5f7e1a69c022aa9dcd3a4b9121a",
+      "image_sha256": "84e1029e1db7586b262c36dc8be87c21470d4ae408cbcfe51c24febcc560ff46"
+    },
+    "chapters/b24-information-security-recovery.html": {
+      "characters": 11207,
+      "sha256": "e9ce444ae6d30b8b3a14408c1d1e7e27f7de1bbdf2c8d88e2df3c64c48e9e6e5",
+      "image_sha256": "93d85221dde259d584bf69003a1e3bdc2fb0c4773a1a5af5ee61c454db9b97de"
+    },
+    "chapters/b25-security-risks-ai-systems.html": {
+      "characters": 11952,
+      "sha256": "fb176fc23f2c53303d9a8144703682c65a9b467a8a94d220e1c1953e7d4a520c",
+      "image_sha256": "7c85002fe8204ab7f4b1b73f758dcebbba65d6dbc612565e63aa27b4c1d87400"
+    },
+    "chapters/b26-secondary-use-open-science.html": {
+      "characters": 13175,
+      "sha256": "6655b72b3cd3730d9896d3a61083146b6bf7a3700dae696c61e5990eacdf7d09",
+      "image_sha256": "c09ff9ca522d3926582feb772237afd94e2425fcae2f4847cab75d3834fbe949"
+    },
+    "chapters/b27-model-passport-study-report.html": {
+      "characters": 11733,
+      "sha256": "f1fc5699c3ba14c7833bb890fdc0280bbda3da521682f0d53a37efaba1c23fdb",
+      "image_sha256": "f5c44a12f2d241b272031e56731a48642c9b09f9385d8dc44860ec8c76ba86bc"
+    },
+    "chapters/b28-case-atlas-glossary.html": {
+      "characters": 15253,
+      "sha256": "c04b324f90ee2f095ead72b8f6c9469df7625e86c6e31c678a457a2d3a25cc56",
+      "image_sha256": "ff75c8d62b8fc263044e99207c8d2df3b524e090234dbd9b20560ca21bdbf8c4"
+    },
+    "index.html": {
+      "characters": 2922,
+      "sha256": "f0591d9ff1047ca41a2de159761abac51f63da0888a54edfe7194f7295818c43",
+      "image_sha256": "9813578771d853755257442368067cecc291a4e20a6b7cda03b04ed83a3a12f1"
+    }
+  }
+}
