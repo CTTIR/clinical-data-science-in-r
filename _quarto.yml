@@ -16,6 +16,24 @@
       "source"
     ],
     "search": true,
+    "sidebar": {
+      "tools": [
+        {
+          "icon": "mortarboard",
+          "text": "Courses",
+          "menu": [
+            {
+              "text": "Course: Clinical Data Science in R",
+              "href": "https://cttir.github.io/clinical-data-science-in-r-course/"
+            },
+            {
+              "text": "Sister course: Data, Algorithms, Responsibility",
+              "href": "https://cttir.github.io/data-algorithms-responsibility/"
+            }
+          ]
+        }
+      ]
+    },
     "chapters": [
       "index.qmd",
       {

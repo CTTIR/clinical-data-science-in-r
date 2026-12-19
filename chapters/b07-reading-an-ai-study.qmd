@@ -21,8 +21,10 @@ set.seed(2607)
 researchers and peer reviewers · **Prerequisites:** @sec-b05 (validation designs) and @sec-b06 (2 × 2 table,
 calibration, thresholds)
 
-**In the course:** [W2 · Language models and evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w2-language-models-and-evidence.html)
-and [W3 · Diagnostics, prediction and evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w3-diagnostics-prediction-evidence.html) ·
+**In the course:** [W2 · Language models and scientific evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w2-language-models-and-evidence.html)
+(required reading) and [W3 · Diagnostics, prediction and external evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w3-diagnostics-prediction-evidence.html)\
+**In the sister course** [Data, Algorithms, Responsibility](https://cttir.github.io/data-algorithms-responsibility/)**:**
+[W5 · Statistics as an ethical instrument](https://cttir.github.io/data-algorithms-responsibility/lessons/w5-statistics-as-ethical-instrument.html)\
 **Data:** *published* figures from one external validation study and a *synthetic* (fictitious) abstract; no patient
 data · **Core reading time:** about 11 minutes
 :::

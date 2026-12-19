@@ -20,10 +20,11 @@ set.seed(2222)
 **For:** research teams, clinical IT and regulatory staff, clinicians who are asked to "just try" a tool, and
 reviewers; the core reading needs no programming. · **Prerequisites:** the fracture alert in @sec-b09; pilot operation
 and monitoring in @sec-b20; types of evidence in @sec-b07.\
-**In the course:** [W7 · Regulation, data protection and
-incident](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w7-regulation-data-protection-incident.html)
-(regulatory note), [W8 · Colloquium and
-decision](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html) ·
+**In the course:** [W7 · Regulation, data protection and a security incident](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w7-regulation-data-protection-incident.html)
+(required reading; regulatory note; [Case sheets W7](https://cttir.github.io/clinical-data-science-in-r-course/exercises/casebook-w7-tabletop.html)) and
+[W8 · Model colloquium, decision and review](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html)\
+**In the sister course** [Data, Algorithms, Responsibility](https://cttir.github.io/data-algorithms-responsibility/)**:**
+[W9 · Regulation, liability and responsibility](https://cttir.github.io/data-algorithms-responsibility/lessons/w9-regulation-liability-responsibility.html)\
 **Data:** no patient data; fictional documents; legal status checked on 8 November 2026 · **Core reading time:**
 about 11 minutes
 :::

@@ -20,11 +20,9 @@ set.seed(1111)
 **For:** physiotherapists, rehabilitation and trauma clinicians, and researchers who compare a new measurement method
 with an established one. · **Prerequisites:** repeated measurements and the unit of analysis from @sec-b03; the
 measurement chain from @sec-b10.\
-**In the course:** [W4 · What imaging, gait and tissue models
-measure](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w4-imaging-gait-tissue.html) (gait
-station) and [W5 · Causal questions, trajectories and
-phenotypes](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w5-causality-trajectories-phenotypes.html)
-· **Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
+**In the course:** [W4 · What imaging, gait and tissue models measure](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w4-imaging-gait-tissue.html)
+(gait station; [Lab W4](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w4-spectra-animal-split.html)) ·
+**Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
 :::
 
 ## Case and decision {#sec-b11-case}

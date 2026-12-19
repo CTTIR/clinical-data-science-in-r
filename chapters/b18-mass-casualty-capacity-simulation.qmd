@@ -22,7 +22,8 @@ planners, analysts in hospital operations · **Prerequisites:** the difference b
 capacity change (@sec-b17); random draws and replications, as in
 [Strategy in R: Monte Carlo Methods for Games](https://cttir.github.io/strategy-in-r/sec-monte-carlo.html)\
 **In the course:** [W6 · Pharmacometrics, forecasting and simulation](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w6-pharmacometrics-forecasting-simulation.html)
-(required reading, as an alternative to @sec-b15) · **Data:** synthetic (generated in the chapter) ·
+(required reading, as an alternative to @sec-b15; [Lab W6](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w6-forecast-pk-simulation.html)) ·
+**Data:** synthetic (generated in the chapter) ·
 **Core reading time:** about 10 minutes
 :::
 

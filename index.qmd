@@ -56,10 +56,10 @@ chapters of this book as required reading. Readers working through the book on t
 
 | Course stage | Required reading per workshop | Supplementary |
 |---|---|---|
-| I · Entry | W1: @sec-b01, @sec-b03 · W2: @sec-b07, @sec-b08 | @sec-b23, @sec-b25 |
-| II · Application | W3: @sec-b06, @sec-b09 · W4: @sec-b10, @sec-b19 | @sec-b11, @sec-b12 |
-| III · Advanced | W5: @sec-b02, @sec-b13 · W6: @sec-b17 and @sec-b15 or @sec-b18 | @sec-b14, @sec-b16, @sec-b27 |
-| IV · Translation | W7: @sec-b22, @sec-b23 · W8: @sec-b27, @sec-b28 | @sec-b20, @sec-b21, @sec-b24, @sec-b25 |
+| I · Entry | W1: @sec-b01, @sec-b03 · W2: @sec-b07, @sec-b08 | @sec-b02, @sec-b04, @sec-b05, @sec-b21, @sec-b23, @sec-b25 |
+| II · Application | W3: @sec-b06, @sec-b09 · W4: @sec-b10, @sec-b19 | @sec-b05, @sec-b07, @sec-b11, @sec-b12, @sec-b17, @sec-b21, @sec-b23, @sec-b27 |
+| III · Advanced | W5: @sec-b02, @sec-b13 · W6: @sec-b17 and @sec-b15 or @sec-b18 | @sec-b03, @sec-b04, @sec-b12, @sec-b14, @sec-b16, @sec-b19 |
+| IV · Independent application | W7: @sec-b22, @sec-b23 · W8: @sec-b27, @sec-b28 | @sec-b19, @sec-b20, @sec-b21, @sec-b24, @sec-b25, @sec-b26 |
 
 For a quick look-up, the first question decides the route. “How reliable is the alert for this patient?” leads from
 @sec-b09 via @sec-b06 to @sec-b21. “May our test set contain images from the same animal?” leads from @sec-b10 via
@@ -80,7 +80,11 @@ the relevant sections of:
 - [CTTIR Courses](https://cttir.github.io/courses/) – a four-part biostatistics curriculum in R whose progression the
   course for this book follows;
 - [CTTIR Tutorials](https://cttir.github.io/tutorials/) – stand-alone tutorials on foundations, regression, time
-  series, Bayesian statistics, machine learning and clinical biostatistics.
+  series, Bayesian statistics, machine learning and clinical biostatistics;
+- [Data, Algorithms, Responsibility](https://cttir.github.io/data-algorithms-responsibility/) – *Responsible Data
+  Science in R*, a sister course to the course for this book, on the ethics of technology, data and AI in medicine.
+  It asks why checks such as those in Part VI are needed and where the value decisions lie; this book shows how a
+  team carries them out.
 
 Each chapter ends with a “Further reading” section that points to the matching sections.
 

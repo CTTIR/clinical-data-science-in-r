@@ -22,10 +22,10 @@ chapter_ids <- sprintf("b%02d", 1:28)
 course_url <- "https://cttir.github.io/clinical-data-science-in-r-course/lessons/"
 workshops <- data.frame(
   id = paste0("W", 1:8),
-  title = c("From clinical case to question", "Language models and evidence",
-            "Diagnostics, prediction and evidence", "Imaging, gait and tissue",
-            "Causality, trajectories and phenotypes", "Pharmacometrics, forecasting and simulation",
-            "Regulation, data protection and incident", "Colloquium and decision"),
+  title = c("From clinical case to testable question", "Language models and scientific evidence",
+            "Diagnostics, prediction and external evidence", "What imaging, gait and tissue models measure",
+            "Causal questions, trajectories and phenotypes", "Pharmacometrics, forecasting and simulation",
+            "Regulation, data protection and a security incident", "Model colloquium, decision and review"),
   slug = c("w1-from-clinical-case-to-question", "w2-language-models-and-evidence",
            "w3-diagnostics-prediction-evidence", "w4-imaging-gait-tissue",
            "w5-causality-trajectories-phenotypes", "w6-pharmacometrics-forecasting-simulation",
@@ -249,9 +249,9 @@ nav_table <- function(which) {
 course, supervisors who assign a project · **Prerequisites:** none; the chapter is an entry point and points to the
 chapters that hold the prerequisites
 
-**In the course:** [W1 · From clinical case to question](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w1-from-clinical-case-to-question.html)
-· [W8 · Colloquium and decision](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html)
-(required) · **Data:** no patient data; the atlas, navigator and glossary are stored as tables in the chapter ·
+**In the course:** [W8 · Model colloquium, decision and review](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html)
+(required reading) ·
+**Data:** no patient data; the atlas, navigator and glossary are stored as tables in the chapter ·
 **Core reading time:** about 9 minutes
 :::
 

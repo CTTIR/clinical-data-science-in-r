@@ -22,11 +22,12 @@ set.seed(2027)
 about the next step · **Prerequisites:** accuracy, calibration and denominators (@sec-b06), reading an AI study
 (@sec-b07), grouped splits and transfer (@sec-b19); for the decision sheet @sec-b21 to @sec-b25
 
-**In the course:** [W8 · Colloquium and decision](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html)
-(required); project milestones from
-[W3](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w3-diagnostics-prediction-evidence.html) to
-[W7](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w7-regulation-data-protection-incident.html)
-· **Data:** synthetic (the teaching case of @sec-b19, rebuilt in the chapter) · **Core reading time:** about 10 minutes
+**In the course:** [W8 · Model colloquium, decision and review](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html)
+(required reading); the model passport is started in
+[W4 · What imaging, gait and tissue models measure](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w4-imaging-gait-tissue.html)\
+**In the sister course** [Data, Algorithms, Responsibility](https://cttir.github.io/data-algorithms-responsibility/)**:**
+[W10 · Synthesis and position](https://cttir.github.io/data-algorithms-responsibility/lessons/w10-synthesis-and-position.html)\
+**Data:** synthetic (the teaching case of @sec-b19, rebuilt in the chapter) · **Core reading time:** about 10 minutes
 :::
 
 ## Case and decision {#sec-b27-case}

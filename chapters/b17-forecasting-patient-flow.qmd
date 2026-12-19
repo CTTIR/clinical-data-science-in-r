@@ -22,9 +22,9 @@ forecast dashboards · **Prerequisites:** counts, denominators and how routine d
 calibration (@sec-b06); a first look at time series in
 [Methods in R: Time Series: Introduction](https://cttir.github.io/methods-in-r/sec-ch-09-timeseries.html#sec-chapters-09-timeseries-time-series-introduction)\
 **In the course:** [W6 · Pharmacometrics, forecasting and simulation](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w6-pharmacometrics-forecasting-simulation.html)
-(required reading); transfer exercise in
-[W3 · Diagnostics, prediction and external evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w3-diagnostics-prediction-evidence.html)
-· **Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
+(required reading; [Lab W6](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w6-forecast-pk-simulation.html)); transfer exercise in
+[W3 · Diagnostics, prediction and external evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w3-diagnostics-prediction-evidence.html) ·
+**Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
 :::
 
 ## Case and decision {#sec-b17-case}

@@ -20,9 +20,12 @@ set.seed(909)
 **For:** clinicians, medical students and reviewers who have to act on a positive image-analysis alert; the core
 reading needs no programming. · **Prerequisites:** the fourfold table from @sec-b06; the idea of a target population
 from @sec-b01.\
-**In the course:** [W3 · Diagnostics, prediction and external
-evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w3-diagnostics-prediction-evidence.html)
-· **Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
+**In the course:** [W3 · Diagnostics, prediction and external evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w3-diagnostics-prediction-evidence.html)
+(required reading; [Lab W3](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w3-diagnostic-accuracy.html))\
+**In the sister course** [Data, Algorithms, Responsibility](https://cttir.github.io/data-algorithms-responsibility/)**:**
+[W2 · Ethical tools and values in the artefact](https://cttir.github.io/data-algorithms-responsibility/lessons/w2-ethical-tools-values-in-artefacts.html) and
+[W6 · Evidence, thresholds and reference values](https://cttir.github.io/data-algorithms-responsibility/lessons/w6-evidence-thresholds-reference-values.html)\
+**Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
 :::
 
 ## Case and decision {#sec-b09-case}

@@ -21,10 +21,10 @@ set.seed(1919)
 prediction and imaging studies · **Prerequisites:** units of analysis and denominators (@sec-b03), training and test
 data with a baseline (@sec-b05), spectra and the hyperspectral measurement chain (@sec-b10)\
 **In the course:** [W4 · What imaging, gait and tissue models measure](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w4-imaging-gait-tissue.html)
-(required reading), also used in
-[W6 · Pharmacometrics, forecasting and simulation](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w6-pharmacometrics-forecasting-simulation.html)
-and [W8 · Model colloquium and decision](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html)
-· **Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
+(required reading; [Lab W4](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w4-spectra-animal-split.html)), also used in
+[W6 · Pharmacometrics, forecasting and simulation](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w6-pharmacometrics-forecasting-simulation.html) ([Lab W6](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w6-forecast-pk-simulation.html))
+and [W8 · Model colloquium, decision and review](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html) ·
+**Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
 :::
 
 ## Case and decision {#sec-b19-case}

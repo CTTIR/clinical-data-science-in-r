@@ -20,7 +20,10 @@ set.seed(1101)
 **For:** medical students, clinical researchers and doctoral candidates who are new to data analysis ·
 **Prerequisites:** basic clinical knowledge; no programming experience
 
-**In the course:** [W1 · From clinical case to question](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w1-from-clinical-case-to-question.html) ·
+**In the course:** [W1 · From clinical case to testable question](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w1-from-clinical-case-to-question.html)
+(required reading)\
+**In the sister course** [Data, Algorithms, Responsibility](https://cttir.github.io/data-algorithms-responsibility/)**:**
+[W1 · Responsibility along the chain](https://cttir.github.io/data-algorithms-responsibility/lessons/w1-responsibility-along-the-chain.html)\
 **Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
 :::
 

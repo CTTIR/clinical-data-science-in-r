@@ -21,8 +21,11 @@ set.seed(1616)
 experiments ·
 **Prerequisites:** proportions and denominators (@sec-b03), the difference between describing and explaining
 (@sec-b02)\
-**In the course:** [W5 · Causality, trajectories and phenotypes](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w5-causality-trajectories-phenotypes.html) and
-[W6 · Pharmacometrics, forecasting and simulation](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w6-pharmacometrics-forecasting-simulation.html) ·
+**In the course:** [W5 · Causal questions, trajectories and phenotypes](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w5-causality-trajectories-phenotypes.html)
+([Lab W5](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w5-causality-trajectories.html)) and [W6 · Pharmacometrics, forecasting and simulation](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w6-pharmacometrics-forecasting-simulation.html)
+([Lab W6](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w6-forecast-pk-simulation.html))\
+**In the sister course** [Data, Algorithms, Responsibility](https://cttir.github.io/data-algorithms-responsibility/)**:**
+[W5 · Statistics as an ethical instrument](https://cttir.github.io/data-algorithms-responsibility/lessons/w5-statistics-as-ethical-instrument.html)\
 **Data:** synthetic, fictitious animals (generated in the chapter) ·
 **Core reading time:** about 10 minutes
 :::

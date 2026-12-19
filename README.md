@@ -11,6 +11,9 @@ Read online: <https://cttir.github.io/clinical-data-science-in-r/>
 
 Companion course (eight workshops, 32 teaching units): <https://cttir.github.io/clinical-data-science-in-r-course/>
 
+Sister course on the ethics of technology, data and AI in medicine, *Data, Algorithms, Responsibility*:
+<https://cttir.github.io/data-algorithms-responsibility/>
+
 ## Structure
 
 | Part | Chapters |

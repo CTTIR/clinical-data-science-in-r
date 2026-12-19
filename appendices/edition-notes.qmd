@@ -2,7 +2,7 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-11-08 · Last changed: 2026-11-09*
+*R. Heller · Date: 2026-11-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
@@ -16,6 +16,7 @@
 | Online | <https://cttir.github.io/clinical-data-science-in-r/> |
 | Source | <https://github.com/CTTIR/clinical-data-science-in-r> |
 | Companion course | <https://cttir.github.io/clinical-data-science-in-r-course/> |
+| Sister course | <https://cttir.github.io/data-algorithms-responsibility/> |
 
 Changes between editions are recorded in the repository history. Corrections are welcome as
 [issues](https://github.com/CTTIR/clinical-data-science-in-r/issues).

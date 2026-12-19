@@ -20,12 +20,14 @@ set.seed(2121)
 **For:** clinicians, nurses, researchers and reviewers who have to justify how an alert is used; the core reading
 needs no programming. · **Prerequisites:** the fracture alert and its predictive values in @sec-b09; absolute
 frequencies and thresholds from @sec-b06.\
-**In the course:** [W2 · Language models and
-evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w2-language-models-and-evidence.html)
-(conversation card), [W3 · Diagnostics, prediction and external
-evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w3-diagnostics-prediction-evidence.html)
-(errors by group), [W8 · Colloquium and
-decision](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html) ·
+**In the course:** [W2 · Language models and scientific evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w2-language-models-and-evidence.html)
+(conversation card), [W3 · Diagnostics, prediction and external evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w3-diagnostics-prediction-evidence.html)
+(errors by group; [Lab W3](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w3-diagnostic-accuracy.html)),
+[W7 · Regulation, data protection and a security incident](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w7-regulation-data-protection-incident.html) ([Case sheets W7](https://cttir.github.io/clinical-data-science-in-r-course/exercises/casebook-w7-tabletop.html)) and
+[W8 · Model colloquium, decision and review](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html)\
+**In the sister course** [Data, Algorithms, Responsibility](https://cttir.github.io/data-algorithms-responsibility/)**:**
+[W2 · Ethical tools and values in the artefact](https://cttir.github.io/data-algorithms-responsibility/lessons/w2-ethical-tools-values-in-artefacts.html) and
+[W8 · Learning systems: target, fairness and deployment](https://cttir.github.io/data-algorithms-responsibility/lessons/w8-learning-systems-fairness-deployment.html)\
 **Data:** synthetic (generated in the chapter) · **Core reading time:** about 10 minutes
 :::
 

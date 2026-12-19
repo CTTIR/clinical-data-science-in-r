@@ -20,10 +20,14 @@ set.seed(2323)
 **For:** clinical researchers, data stewards, teachers who want to show real examples, and reviewers; the core reading
 needs no programming. · **Prerequisites:** the gait measurement from video in @sec-b11; how data arise in @sec-b03;
 the regulatory note in @sec-b22 helps but is not required.\
-**In the course:** [W7 · Regulation, data protection and
-incident](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w7-regulation-data-protection-incident.html)
-(data flow and DPIA screening); also used in W1, W2, W4 and
-[W8](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html) ·
+**In the course:** [W7 · Regulation, data protection and a security incident](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w7-regulation-data-protection-incident.html)
+(required reading; data flow and DPIA screening; [Case sheets W7](https://cttir.github.io/clinical-data-science-in-r-course/exercises/casebook-w7-tabletop.html)); also used in
+[W1 · From clinical case to testable question](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w1-from-clinical-case-to-question.html) ([Lab W1](https://cttir.github.io/clinical-data-science-in-r-course/exercises/lab-w1-case-table.html)),
+[W2 · Language models and scientific evidence](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w2-language-models-and-evidence.html) ([Case sheet W2](https://cttir.github.io/clinical-data-science-in-r-course/exercises/casebook-w2-untrusted-instruction.html)),
+[W4 · What imaging, gait and tissue models measure](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w4-imaging-gait-tissue.html) and
+[W8 · Model colloquium, decision and review](https://cttir.github.io/clinical-data-science-in-r-course/lessons/w8-colloquium-and-decision.html)\
+**In the sister course** [Data, Algorithms, Responsibility](https://cttir.github.io/data-algorithms-responsibility/)**:**
+[W4 · Data protection and governance](https://cttir.github.io/data-algorithms-responsibility/lessons/w4-data-protection-and-governance.html)\
 **Data:** synthetic (data-flow register generated in the chapter); legal status checked on 8 November 2026 ·
 **Core reading time:** about 11 minutes
 :::
