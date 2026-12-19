@@ -59,7 +59,7 @@ the author.
 
 **Clinical Data Science in R: Methods in Clinical AI and Translational Trauma Research**
 
-© 2025–2026 Raban Heller. ORCID: .
+© 2025–2026 Raban Heller.
 
 Text and figures: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code:
 [MIT licence](https://opensource.org/licenses/MIT).
