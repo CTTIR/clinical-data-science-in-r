@@ -470,7 +470,7 @@ case: the same distinction between ranking, calibration and decision cost appear
 
 ## Further reading {#sec-b17-further}
 
-- @sec-b18 for the second question on the planning screen: what a capacity change would do, given arrivals.
+- @sec-b18 for the second question on the planning screen, concerning the effect of a change in capacity for a given pattern of arrivals.
 - @sec-b06 for calibration and decision thresholds in a diagnostic setting.
 - @sec-b20 for monitoring a deployed tool, including drift after a change of season or practice.
 - [Methods in R: Forecast Accuracy Metrics](https://cttir.github.io/methods-in-r/sec-ch-09-timeseries.html#sec-chapters-09-timeseries-forecast-accuracy-metrics)

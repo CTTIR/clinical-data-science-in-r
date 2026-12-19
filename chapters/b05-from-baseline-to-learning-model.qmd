@@ -592,7 +592,7 @@ would describe new patients from the same hospital and period, not another hospi
 
 ## Further reading {#sec-b05-further}
 
-- @sec-b06 — the same test patients, now with calibration, thresholds and consequences for two groups.
+- @sec-b06 — calibration, thresholds and consequences for two groups in the same test population.
 - @sec-b19 — what changes when the test patients come from another centre or a later period.
 - [Methods in R: Nested Cross-Validation](https://cttir.github.io/methods-in-r/sec-ch-13-ml.html#sec-chapters-13-ml-nested-cv)
   — how to estimate the performance of a tuned procedure without a separate test set.

@@ -455,7 +455,7 @@ monitoring sheet to state an override or stop condition for their own model.
 
 ## Further reading {#sec-b20-further}
 
-- @sec-b19 for what the validation behind a pilot did and did not test.
+- @sec-b19 for the scope and limitations of the validation underlying a pilot.
 - @sec-b21 for the ethics of shifting burdens between patients and staff.
 - @sec-b24 for version control, signed releases and recovery after a faulty update.
 - @sec-b26 for small aggregates and responsible sharing of monitoring results.

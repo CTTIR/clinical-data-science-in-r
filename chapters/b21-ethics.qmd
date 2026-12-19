@@ -379,7 +379,7 @@ of the intended population in the setting A data; using the tool for them is a c
 
 ## Further reading {#sec-b21-further}
 
-- @sec-b09 – the alert, the two settings and the predictive values on which this chapter builds.
+- @sec-b09 – the alert, the two settings and the predictive values underlying this chapter.
 - @sec-b06 – thresholds and absolute frequencies, to weigh false alarms against missed fractures.
 - @sec-b20 – how group-specific error rates enter a monitoring plan with escalation and stop criteria.
 - @sec-b22 and @sec-b23 – when a change in the patient group changes the intended purpose, and how group data may be

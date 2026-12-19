@@ -23,7 +23,7 @@ type, method or failure pattern; the navigator in @sec-b28 leads from the starti
 The 28 chapters are grouped into seven parts. The chapter number doubles as a fixed identifier used by the course and
 by teaching teams: chapter 9 is B09. Every chapter follows the same pattern:
 
-1. **Case and decision.** One person or role, one question and an action with consequences.
+1. **Case and decision.** Specify one person or role, one question and an action with consequences.
 2. **Core reading.** A labelled figure or table, the key assumption and a question for discussion. The core reading
    is clearly marked, runs to about 800–1,200 words (8–12 minutes) and is the required reading in the course.
 3. **Lab or decision exercise.** In computational chapters, the complete route in R from inputs to result; in legal

@@ -404,7 +404,7 @@ threshold, keep the faster method without shifting its errors onto patients.
 
 ## Look up and transfer {#sec-b11-lookup}
 
-- **Reviewer question:** The study reports limits of agreement of ±4° from 600 steps of 30 participants. Were the
+- **Reviewer question:** The study reports limits of agreement of ±4° based on 600 steps recorded in 30 participants. Were the
   limits computed for single steps or for participant means, how were repeated steps handled, and was the tolerance
   defined before the analysis?
 - **Self-test:** The ward wants to record only three steps per patient. Using the variance components from the lab,
@@ -441,7 +441,7 @@ an assumption to check.
 
 ## Further reading {#sec-b11-further}
 
-- @sec-b23 – the data flow from gait video to angle, service provider and deletion point.
+- @sec-b23 – the flow of data from gait video to angle, including the service provider and the point of deletion.
 - @sec-b13 – repeated measurements over time and the person as the unit of analysis.
 - @sec-b10 – the measurement chain of a second imaging method, where the first error is the light.
 - [Methods in R: Bland-Altman Plots](https://cttir.github.io/methods-in-r/sec-ch-06-visualisation.html#sec-chapters-06-visualisation-bland-altman-plots)

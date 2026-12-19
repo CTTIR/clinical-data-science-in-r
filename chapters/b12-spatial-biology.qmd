@@ -518,7 +518,7 @@ belong in the analysis plan before the data are seen.
 
 ## Further reading {#sec-b12-further}
 
-- @sec-b14 – when a pattern in high-dimensional data is a cluster, a gradient or an artefact.
+- @sec-b14 – distinguishing between a cluster, a gradient and an artefact in high-dimensional data.
 - @sec-b26 – controlled access and minimisation for image data linked to patients.
 - @sec-b22 – the IVD vignette and how an intended purpose changes the regulatory question.
 - [Methods in R: Spatial

@@ -476,7 +476,7 @@ report the δ at which the conclusion changes. Recording the reason "discharged 
 
 ## Further reading {#sec-b13-further}
 
-- @sec-b03 – how missing values and denominators arise in clinical data, before any model.
+- @sec-b03 – the origin of missing values and denominators in clinical data before a model is fitted.
 - @sec-b16 – how much a small sample can say, and how to state the remaining uncertainty.
 - [Methods in R: Random-Slope Models](https://cttir.github.io/methods-in-r/sec-ch-07-regression.html#sec-chapters-07-regression-random-slopes) – model formulation, diagnostics and warning signs.
 - [Methods in R: Sensitivity Analyses in Clinical Trials](https://cttir.github.io/methods-in-r/sec-ch-14-clinical.html#sec-chapters-14-clinical-sensitivity-analysis-clinical) – the wider family of sensitivity analyses for missing outcomes.

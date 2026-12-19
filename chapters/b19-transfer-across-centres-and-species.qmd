@@ -531,8 +531,7 @@ which fold. Keep the split plan, the fold file and the model version together an
 
 ## Look up and transfer {#sec-b19-lookup}
 
-- **Reviewer question:** Which unit is new in your test set, how many of these units are there, and is the result
-  reported per unit? Please provide the split plan with the number of shared IDs per fold.
+- **Reviewer question:** Which unit is new in the test set? How many such units are there, and is the result reported per unit? Please provide the split plan with the number of shared IDs per fold.
 - **Self-test:** A team measures six pigs (three of each class) in two laboratories: pigs 1–4 in laboratory 1, pigs
   5–6 in laboratory 2, with 40 spectra per pig. A random 80/20 split of all 240 spectra gives 98% accuracy on 48 test
   spectra. (a) Which claim does this result support? (b) What is the independent denominator for a claim about new pigs?
@@ -570,7 +569,7 @@ cohort, time or species", and in W8 groups defend which new case their model ref
 
 ## Further reading {#sec-b19-further}
 
-- @sec-b10 for the hyperspectral measurement chain and why pixel, image, animal and person are different units.
+- @sec-b10 for the hyperspectral measurement chain and the distinction between pixel, image, animal and person as units.
 - @sec-b05 for baselines and the order of preprocessing, tuning and testing that the group split must respect.
 - @sec-b20 for what happens after a successful external test: shadow operation, drift and monitoring.
 - @sec-b27 for reporting the split plan and the tested new case in a model passport.

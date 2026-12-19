@@ -609,8 +609,8 @@ such as device manuals or published figures.
 
 ## Look up and transfer {#sec-b04-lookup}
 
-- **Reviewer question:** Can the number in the main figure be regenerated from the raw data with the published code
-  and a single command, and is there a stated target value that the code checks?
+- **Reviewer question:** Can the value in the main figure be reproduced from the raw data using the published code and a single
+  command? Is a target value specified and checked by the code?
 - **Self-test:** A colleague sends you `analysis.R`. It starts with `setwd("C:/Users/maria/Documents/thesis")`, loads
   `data_final_clean.csv` and draws the figure. There is no other file. List three things you need before you can say
   whether the figure is reproducible.
@@ -633,7 +633,7 @@ such as device manuals or published figures.
 
 ## Further reading {#sec-b04-further}
 
-- @sec-b03 — where the tables and their denominators come from.
+- @sec-b03 — the origin of the tables and their respective denominators.
 - @sec-b24 — information security, backups and recovery from a verified copy.
 - @sec-b27 — the model passport, which builds on the artefact passport of this chapter.
 - [CTTIR Course 1, Week 1 Session 2: R, RStudio, Quarto, and renv toolchain](https://cttir.github.io/courses/course1_foundations/labs/lab_week1_session2.html) — installing and using the tools step by step.

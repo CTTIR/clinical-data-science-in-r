@@ -468,7 +468,7 @@ can stop it, and set a review after a fixed number of alerts.
 
 ## Further reading {#sec-b27-further}
 
-- @sec-b19 – the split plan, ID checks and external tests behind the teaching passport.
+- @sec-b19 – the split plan, ID checks and external tests underlying the teaching passport.
 - @sec-b07 – how to read a published AI study with the same guidelines.
 - @sec-b16 – sample size, small denominators and the 3Rs for the next animal experiment.
 - [Methods in R: Reporting templates](https://cttir.github.io/methods-in-r/sec-reporting-index.html), in particular

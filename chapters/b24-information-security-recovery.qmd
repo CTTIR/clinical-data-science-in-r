@@ -420,7 +420,7 @@ not a security attack, but for integrity it has the same effect.
 
 ## Further reading {#sec-b24-further}
 
-- @sec-b04 – a reproducible R project in which file versions and outputs can be traced.
+- @sec-b04 – traceability of file versions and outputs in a reproducible R project.
 - @sec-b20 – stop criteria, fallback and restart in the monitoring plan.
 - @sec-b23 – the data-protection side of the same incident.
 - @sec-b25 – attacks specific to learning and generative systems, from prompt injection to poisoned artefacts.

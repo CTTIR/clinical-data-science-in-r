@@ -463,7 +463,7 @@ intercept) on local data, and a table of flagged, found and missed patients per 
 
 ## Further reading {#sec-b06-further}
 
-- @sec-b05 — how the model, the split and the test patients used here were built.
+- @sec-b05 — development of the model, definition of the split and selection of the test patients used here.
 - @sec-b09 — the same 2 × 2 logic for a diagnostic alert at two different prevalences.
 - @sec-b21 — who bears the consequences of missed cases and false alarms, and how to discuss them with patients.
 - [Methods in R: Week 3, Session 5 — Calibration, discrimination, ROC/AUC, Brier score](https://cttir.github.io/methods-in-r/sec-ch-07-regression.html#sec-chapters-07-regression-labs-lab-calibration-discrimination-roc-auc-brier-score)

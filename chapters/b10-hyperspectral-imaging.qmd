@@ -461,7 +461,7 @@ detects a calibration problem before any animal is analysed.
 
 ## Further reading {#sec-b10-further}
 
-- @sec-b19 – what happens when images of known animals end up in the test set.
+- @sec-b19 – the consequences of including images of known animals in the test set.
 - @sec-b16 – how much uncertainty remains with four animals per group.
 - @sec-b27 – the model passport, where the index belongs as the reference method.
 - [Methods in R: Principal Component

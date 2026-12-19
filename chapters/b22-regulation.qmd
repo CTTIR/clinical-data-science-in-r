@@ -305,7 +305,7 @@ investigation plan if it wants to test the app on patients, and a data-protectio
 
 ## Further reading {#sec-b22-further}
 
-- @sec-b20 – how a pilot is monitored and stopped; the deployer's duties in practice.
+- @sec-b20 – monitoring and stopping a pilot and the practical duties of the deployer.
 - @sec-b23 – the data-protection review that runs in parallel to the regulatory note.
 - @sec-b24 – release records and version checks that make a "documented version" verifiable.
 - @sec-b27 – the model passport and decision sheet into which the classification note is copied.

@@ -410,7 +410,7 @@ for such analyses is the subject of @sec-b23 and @sec-b26.
 
 ## Further reading {#sec-b02-further}
 
-- @sec-b03 — how data arise, and why missing values can follow the same selection logic.
+- @sec-b03 — the origin of the data and the role of the same selection mechanisms in the occurrence of missing values.
 - @sec-b05 and @sec-b06 — building and evaluating the prognostic model of Step 6.
 - @sec-b13 — repeated measurements, where time zero and informative drop-out matter again.
 - [CTTIR Course 3, Week 3 Session 3: DAGs with dagitty and ggdag](https://cttir.github.io/courses/course3_design_causal/labs/lab_week3_session3.html) — a full lab on drawing and testing DAGs.

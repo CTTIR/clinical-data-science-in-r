@@ -543,7 +543,7 @@ experiment ([item 1b](https://arriveguidelines.org/arrive-guidelines/study-desig
 
 ## Look up and transfer {#sec-b03-lookup}
 
-- **Reviewer question:** For every mean or proportion reported over time: what is the denominator at that time, who is
+- **Reviewer question:** For each mean or proportion reported over time, what is the denominator at the respective time point? Who is
   missing, and for which documented reason?
 - **Self-test:** On an intensive care unit, C-reactive protein (CRP) is measured daily in unstable patients and twice
   a week in stable ones. A study reports the mean of all CRP values per patient-week and finds that “CRP is higher in
@@ -570,7 +570,7 @@ experiment ([item 1b](https://arriveguidelines.org/arrive-guidelines/study-desig
 
 ## Further reading {#sec-b03-further}
 
-- @sec-b04 — the same tables rebuilt as a reproducible R project from raw exports.
+- @sec-b04 — reproducible reconstruction of the same tables from the raw exports in an R project.
 - @sec-b13 — longitudinal models for repeated measurements with informative drop-out.
 - @sec-b23 — data protection along the whole data flow, including pseudonymisation and the key file.
 - [CTTIR Course 1, Week 1 Session 3: Data types, tidy data, accuracy and precision](https://cttir.github.io/courses/course1_foundations/labs/lab_week1_session3.html) — the long format in practice.

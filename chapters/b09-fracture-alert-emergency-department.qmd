@@ -401,8 +401,8 @@ reporting.
 
 ## Look up and transfer {#sec-b09-lookup}
 
-- **Reviewer question:** The manuscript reports a PPV of 70%. In which population was it measured, what was the
-  prevalence, and was that prevalence fixed by the study design?
+- **Reviewer question:** The manuscript reports a PPV of 70%. In which population was the PPV measured? What was the prevalence, and
+  was it fixed by the study design?
 - **Self-test:** A smaller emergency department wants to use the tool only at night. It performs 400 limb radiographs
   per month on 30 night shifts. Assume a fracture prevalence of 10%, a sensitivity of 90% and, because of older
   equipment, a specificity of 80%. How many alerts and how many false alerts arise per night, what is the PPV, and
@@ -431,7 +431,7 @@ missed, and whether the specificity of 80% reflects a local equipment problem th
 
 ## Further reading {#sec-b09-further}
 
-- @sec-b06 – thresholds, calibration and net benefit for the same fourfold logic.
+- @sec-b06 – thresholds, calibration and net benefit in the same fourfold framework.
 - @sec-b07 – how to read a diagnostic AI study with STARD-AI before trusting its PPV.
 - @sec-b20 – alerts per shift as a monitoring signal during a pilot.
 - @sec-b21 – the same alert from the perspectives of patient, nurse and researcher.

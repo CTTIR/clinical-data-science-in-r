@@ -8,7 +8,7 @@
 
 For every new edition or revised chapter:
 
-- The purpose, readership and prerequisites of the chapter are stated.
+- The chapter specifies its purpose, intended readership and prerequisites.
 - Authorship and licences of reused sources are correct.
 - Every claim, citation, figure caption and cross-reference has been checked; DOIs resolve.
 - Every number is labelled as synthetic, published, assumption or open.

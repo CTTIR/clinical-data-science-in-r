@@ -369,7 +369,7 @@ hospital can re-identify them.
 
 ## Further reading {#sec-b23-further}
 
-- @sec-b11 – how the knee angle is computed from keypoints and why raw video may still be needed for quality control.
+- @sec-b11 – calculation of the knee angle from keypoints and the reasons why raw video may still be required for quality control.
 - @sec-b03 – how small, rare groups in a table make people recognisable.
 - @sec-b24 – protecting the key table, the video store and the logs.
 - @sec-b26 – secondary use, controlled access and the stepwise application of the European Health Data Space

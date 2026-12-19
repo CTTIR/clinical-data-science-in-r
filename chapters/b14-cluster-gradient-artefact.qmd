@@ -451,7 +451,7 @@ effect in randomised data.
 
 ## Further reading {#sec-b14-further}
 
-- @sec-b12 – phenotypes from segmented tissue images, where cluster boundaries also depend on upstream choices.
+- @sec-b12 – phenotypes derived from segmented tissue images, for which cluster boundaries also depend on earlier analytical choices.
 - @sec-b19 – how to plan the external cohort that the test plan needs.
 - [Methods in R: Gaussian Mixture Models](https://cttir.github.io/methods-in-r/sec-ch-08-multivariate.html#sec-chapters-08-multivariate-gaussian-mixture-models) and [k-Means Clustering](https://cttir.github.io/methods-in-r/sec-ch-08-multivariate.html#sec-chapters-08-multivariate-kmeans-clustering) – assumptions, diagnostics and warning signs of both methods.
 - [Methods in R: UMAP and t-SNE – Overview](https://cttir.github.io/methods-in-r/sec-ch-08-multivariate.html#sec-chapters-08-multivariate-umap-tsne-overview) – what two-dimensional embeddings preserve and what they do not.

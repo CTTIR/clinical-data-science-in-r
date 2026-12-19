@@ -383,7 +383,7 @@ prevention: infection might be rare in this model anyway.
 
 ## Further reading {#sec-b16-further}
 
-- @sec-b19 – what changes when a result is transferred from one species or centre to the next.
+- @sec-b19 – changes associated with transferring a result between species or centres.
 - @sec-b27 – reporting templates for animal studies within the model passport.
 - [Methods in R: The Beta-Binomial Model](https://cttir.github.io/methods-in-r/sec-ch-10-bayesian.html#sec-chapters-10-bayesian-beta-binomial-model) and [Prior Specification](https://cttir.github.io/methods-in-r/sec-ch-10-bayesian.html#sec-chapters-10-bayesian-prior-specification) – the conjugate model of this chapter and how to choose and justify priors.
 - [Methods in R: ARRIVE – animal research](https://cttir.github.io/methods-in-r/sec-reporting-arrive.html) – a reporting template for the items discussed here.

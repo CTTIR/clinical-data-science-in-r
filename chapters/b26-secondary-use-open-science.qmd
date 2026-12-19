@@ -394,7 +394,7 @@ the Lab.
 
 ## Further reading {#sec-b26-further}
 
-- @sec-b23 – legal basis, recipients, pseudonymisation and deletion along the whole data flow.
+- @sec-b23 – the legal basis, recipients, pseudonymisation and deletion throughout the data flow.
 - @sec-b03 – how rare combinations arise in the first place and how a teaching dataset is reduced.
 - @sec-b04 – the reproducible R project that the synthetic example and the secure environment both run.
 - @sec-b25 – membership disclosure, the model-level counterpart of the small-group problem.

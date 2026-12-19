@@ -164,7 +164,7 @@ pathway
 
 How to read this output:
 
-- The numbers 1 to 8 on the left are row numbers. R adds them; they are not data.
+- R adds the row numbers 1 to 8 on the left. These numbers are not part of the data.
 - `pid` repeats the same value in every row. It is the *identifier* (ID) that links these rows to Ms K. in other
   tables. It is a pseudonym, not her name. In @sec-b03 the same ID appears in the gait-speed table.
 - `day` has a unit: days since arrival in the emergency department. This starting point is called *time zero*. A
@@ -352,7 +352,7 @@ radiographs or registry data leave the treating hospital (@sec-b23).
 
 ## Further reading {#sec-b01-further}
 
-- @sec-b02 — the same pathway seen as three different questions: describe, predict, explain.
+- @sec-b02 — descriptive, predictive and explanatory questions applied to the same pathway.
 - @sec-b09 — what the fracture flag means in counts of alarms per shift at different prevalences.
 - @sec-b19 — when a result from one centre or one species may be transferred to the next.
 - [Methods in R: The research workflow — 1. Question](https://cttir.github.io/methods-in-r/sec-appendices-a-research-workflow.html#sec-appendices-a-research-workflow-1-question)

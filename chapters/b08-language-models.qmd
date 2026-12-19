@@ -533,7 +533,7 @@ report what the review found — and the decision to drop the generated sentence
 
 ## Further reading {#sec-b08-further}
 
-- @sec-b07 — how to trace a statement from a brief or brochure back to the original study.
+- @sec-b07 — tracing a statement in a brief or brochure to the original study.
 - @sec-b25 — prompt injection, data leakage and other security risks of generative systems.
 - @sec-b21 — teach-back and shared decisions when explaining uncertainty to patients.
 - [Scientometrics in R: Text Mining Bibliographic Corpora](https://cttir.github.io/scientometrics-in-r/text-mining-bibliographic-corpora.html)

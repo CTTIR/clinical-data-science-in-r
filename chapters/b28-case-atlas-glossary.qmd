@@ -722,7 +722,7 @@ for example a rerun of the control matrix of @sec-b25 after a model update.
 
 ## Further reading {#sec-b28-further}
 
-- @sec-b27 – the passport and decision sheet that turn an atlas vignette into a project record.
+- @sec-b27 – documentation of an atlas vignette as a project record using the passport and decision sheet.
 - @sec-b01 – the decision map with addressee, action and fallback, the starting point of every vignette.
 - [Methods in R: Find your method](https://cttir.github.io/methods-in-r/sec-find-your-method.html) – flowchart and
   quick lookup from research question to statistical test.

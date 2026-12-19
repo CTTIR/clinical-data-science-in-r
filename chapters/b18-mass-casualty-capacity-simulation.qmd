@@ -406,8 +406,8 @@ part of the fallback (@sec-b24).
 
 ## Look up and transfer {#sec-b18-lookup}
 
-- **Reviewer question:** Were the scenarios compared on identical input events, how many replications were run, how
-  was the model verified, and which inputs are local data and which are assumptions?
+- **Reviewer question:** Were the scenarios compared using identical input events? How many replications were performed and how was
+  the model verified? Which inputs are based on local data and which on assumptions?
 - **Self-test:** A team compares two and three operating rooms with 50 replications per scenario. Each scenario uses its
   own random seed. They report mean yellow waits of 410 and 200 minutes with overlapping 95% intervals across
   replications and conclude that "the difference is uncertain". What would you change in the design and in the report?
@@ -440,7 +440,7 @@ session.
 
 ## Further reading {#sec-b18-further}
 
-- @sec-b17 for the forecast that often supplies the arrival assumptions of a capacity simulation.
+- @sec-b17 for the forecast on which assumptions about arrivals in a capacity simulation are often based.
 - @sec-b15 for the other simulation type in W6, a mechanistic model checked against an analytical solution.
 - @sec-b21 for the ethics of triage and of distributing waiting between patient groups.
 - @sec-b27 for reporting a simulation in a model passport.

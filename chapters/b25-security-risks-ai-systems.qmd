@@ -419,7 +419,7 @@ keyword filter on PDFs would not be an acceptable test, because it depends on th
 
 ## Further reading {#sec-b25-further}
 
-- @sec-b24 – the general threat model, least privilege, signed artefacts and recovery that this chapter builds on.
+- @sec-b24 – the general threat model, least privilege, signed artefacts and recovery on which this chapter is based.
 - @sec-b23 – data flow, recipients and the assessment of a personal data breach.
 - @sec-b08 – how language models generate text, and why a fluent answer is not a checked one.
 - @sec-b20 – monitoring, stop criteria and re-testing after updates in a running pilot.

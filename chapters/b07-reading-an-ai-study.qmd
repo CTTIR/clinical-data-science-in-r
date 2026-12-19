@@ -318,7 +318,7 @@ needed. An early clinical evaluation reported according to DECIDE-AI would descr
 
 ## Further reading {#sec-b07-further}
 
-- @sec-b06 — the measures (discrimination, calibration, net benefit) that the checks in @tbl-b07-tools ask for.
+- @sec-b06 — the measures required for the checks in @tbl-b07-tools (discrimination, calibration and net benefit).
 - @sec-b20 — how a silent phase, a pilot and monitoring turn an accuracy result into evidence about use.
 - @sec-b27 — the model passport that collects these answers for one's own model.
 - [Methods in R: TRIPOD-AI — prediction models](https://cttir.github.io/methods-in-r/sec-reporting-tripod-ai.html)
