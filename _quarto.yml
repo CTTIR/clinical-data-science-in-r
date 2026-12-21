@@ -136,7 +136,7 @@
       "include-in-header": [
         {"file": "colour-mode.html"},
         {
-          "text": "<script defer data-domain=\"cttir.github.io/clinical-data-science-in-r\" src=\"https://analytics.hellebo.de/js/script.file-downloads.outbound-links.js\"></script>"
+          "text": "<script defer data-domain=\"cttir.github.io/clinical-data-science-in-r\" src=\"https://analytics.hellebo.de/js/script.file-downloads.outbound-links.js\"></script>\n<script defer src=\"https://analytics.hellebo.de/reading/v1.js\" referrerpolicy=\"no-referrer\"></script>"
         }
       ],
       "include-after-body": "style/publication-links.html",
