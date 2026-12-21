@@ -6,7 +6,7 @@
 
 *Methods in Clinical AI and Translational Trauma Research*
 
-[Read online](https://cttir.github.io/clinical-data-science-in-r/) · [PDF](https://cttir.github.io/clinical-data-science-in-r/clinical-data-science-in-r.pdf) · [EPUB](https://cttir.github.io/clinical-data-science-in-r/clinical-data-science-in-r.epub) · [All CTTIR books](https://cttir.github.io/website/books/)
+[Read online](https://cttir.github.io/clinical-data-science-in-r/) · [PDF](https://cttir.github.io/clinical-data-science-in-r/clinical-data-science-in-r.pdf) · [EPUB](https://cttir.github.io/clinical-data-science-in-r/clinical-data-science-in-r.epub) · [All CTTIR books](https://cttir.github.io/website/books/) · [Public data in R](public-data/)
 
 The 28 chapters follow a clinical question through model development and evaluation, ethics, regulation and data protection. Every computational chapter contains a complete R lab with
 synthetic data and verified target values.
