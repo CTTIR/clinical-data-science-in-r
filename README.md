@@ -1,13 +1,15 @@
 # Clinical Data Science in R
 
-<img src="images/cover.png" alt="Cover: Clinical Data Science in R" width="220" align="right">
+<p align="center">
+  <a href="https://cttir.github.io/clinical-data-science-in-r/"><img src="images/cover.png" alt="Clinical Data Science in R cover" width="184"></a>
+</p>
 
-**Methods in Clinical AI and Translational Trauma Research** – a textbook and reference in 28
-chapters and seven parts, from the clinical case through model evaluation and complex models to ethics,
-regulation, data protection and information security. Every computational chapter contains a complete R lab with
+*Methods in Clinical AI and Translational Trauma Research*
+
+[Read online](https://cttir.github.io/clinical-data-science-in-r/) · [PDF](https://cttir.github.io/clinical-data-science-in-r/clinical-data-science-in-r.pdf) · [EPUB](https://cttir.github.io/clinical-data-science-in-r/clinical-data-science-in-r.epub) · [All CTTIR books](https://cttir.github.io/website/books/)
+
+The 28 chapters follow a clinical question through model development and evaluation, ethics, regulation and data protection. Every computational chapter contains a complete R lab with
 synthetic data and verified target values.
-
-Read online: <https://cttir.github.io/clinical-data-science-in-r/>
 
 Companion course (eight workshops, 32 teaching units): <https://cttir.github.io/clinical-data-science-in-r-course/>
 
